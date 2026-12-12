@@ -88,5 +88,10 @@
     "date": "2026-10-09",
     "what": { "ru": "Первый заказ компонентов в Чип и Дип", "en": "First component order from ChipDip" },
     "amount": 4011
+  },
+  {
+    "date": "2026-11-22",
+    "what": { "ru": "Подписка ChatGPT Pro 100", "en": "ChatGPT Pro 100 subscription" },
+    "amount": 10000
   }
 ]
